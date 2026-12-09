@@ -7,12 +7,12 @@ A PHP + MySQL dental clinic web application starter with a bilingual (English/Ar
 - Vanilla JavaScript (Fetch API)
 - PHP 7.4+
 - MySQL 8+
-- Google Identity Services (Google sign-in UI; server-side ID token verification endpoint)
+
 
 ## Requirements
 - XAMPP (Apache + PHP + MySQL) or PHP 7.4+ with MySQL
 - PHP extensions: PDO MySQL, cURL, OpenSSL
-- Google OAuth Web Client ID for real Google sign-in
+
 
 ## Run locally (one-click install)
 1. Extract the `SmileHub` folder into `C:\xampp\htdocs\`.
@@ -28,12 +28,7 @@ A PHP + MySQL dental clinic web application starter with a bilingual (English/Ar
 
 Change these demo passwords before any real use. Database credentials live in `config/config.php` (or `SMILEHUB_DB_*` environment variables).
 
-## Configure Google sign-in
-1. Create a Web OAuth client in Google Cloud Console.
-2. Add your local origin (for example `http://localhost`) to Authorized JavaScript origins.
-3. Copy the Client ID into `config/config.php` as `google_client_id`.
-4. The frontend sends the Google credential to `api/auth/google.php`; the PHP endpoint verifies it with Google's tokeninfo endpoint and then creates or signs in the user.
-5. For production, use HTTPS and configure the exact production domain in Google Cloud Console.
+
 
 ## Important setup notes
 - Demo accounts are created by the installer with hashed passwords; change them before real use.

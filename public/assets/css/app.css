@@ -1,0 +1,117 @@
+/* SmileHub – professional refinements: readability, RTL, responsive layout, admin UI. */
+.skip-link{position:absolute;inset-inline-start:-9999px;top:0;background:var(--navy);color:#fff;padding:10px 16px;z-index:2000}
+.skip-link:focus{inset-inline-start:10px;top:10px}
+.text-gold{color:var(--gold-dark)}
+.text-start-force{text-align:start!important}
+
+/* Readability (the base theme used very small type) */
+body{font-size:15px}
+.announcement-bar{font-size:11px}
+.nav-link{font-size:13px}
+.nav-link.active{color:var(--gold-dark)!important;box-shadow:inset 0 -2px 0 var(--gold)}
+.nav-login{font-size:13px}
+.btn{font-size:13px}
+.btn-language{font-size:12px}
+.hero-lead{font-size:16px}
+.service-card p,.doctor-info p,.contact-detail p{font-size:13.5px}
+.section-heading p,.split-feature p,.page-hero p{font-size:15px}
+.check-list li{font-size:14px}
+.site-footer p,.site-footer a:not(.navbar-brand){font-size:13px}
+.footer-copy{font-size:13px}
+.footer-bottom{font-size:12px}
+.form-control,.form-select{font-size:14px}
+.form-label{font-size:12.5px}
+.table{font-size:13.5px}
+.table thead th{font-size:11px}
+.status-badge{font-size:11px;border-radius:2px}
+.stat-card span{font-size:12.5px}
+.panel-heading p,.dashboard-heading p{font-size:13px}
+.booking-step p{font-size:12.5px}
+.availability-message{font-size:13px}
+.time-slot{font-size:13px;min-width:92px;border-radius:2px}
+.doctor-choice strong{font-size:12.5px}
+.doctor-choice small{font-size:11.5px}
+.service-meta{font-size:12.5px}
+.text-link{font-size:12.5px}
+.list-row{font-size:13px}
+.dropdown-menu{border-radius:2px;border-color:var(--line);box-shadow:var(--shadow);font-size:13px}
+.dropdown-item i{margin-inline-end:8px;color:var(--gold-dark)}
+.dropdown-item:active{background:var(--navy)}
+.btn:focus-visible,.form-control:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+/* Forms */
+.password-field{position:relative}
+.password-field .form-control{padding-inline-end:42px}
+.password-toggle{position:absolute;inset-inline-end:4px;top:50%;transform:translateY(-50%);border:0;background:transparent;color:#7c868e;padding:6px 10px;font-size:16px}
+.password-toggle:hover{color:var(--navy)}
+.form-control[dir="ltr"],.form-control[type=email],.form-control[type=tel]{direction:ltr}
+html[dir="rtl"] .form-control[type=email],html[dir="rtl"] .form-control[type=tel],html[dir="rtl"] .form-control[dir="ltr"]{text-align:right}
+.form-control[type=email]::placeholder,.form-control[type=tel]::placeholder{text-align:start}
+.btn-dark:disabled,.btn:disabled{opacity:.55;cursor:not-allowed}
+.time-slots{gap:10px}
+.doctor-choice{cursor:pointer;border-radius:2px}
+.doctor-choice.active{box-shadow:0 0 0 2px var(--gold) inset}
+.time-slot{cursor:pointer}
+
+/* Dashboard / admin */
+.admin-tabs{gap:6px;flex-wrap:wrap}
+.admin-tabs .nav-link{margin:0;border-radius:2px;background:#fff;border:1px solid var(--line);color:#46515b!important;font-size:13px;padding:10px 16px}
+.admin-tabs .nav-link i{margin-inline-end:6px}
+.admin-tabs .nav-link.active{background:var(--navy)!important;border-color:var(--navy);color:#fff!important;box-shadow:none}
+.stat-card strong{font-size:30px}
+.table-responsive{overflow-x:auto}
+.table td small{font-size:12px}
+.message-card{border:1px solid var(--line);border-inline-start:3px solid var(--line);padding:16px 18px;margin-bottom:12px;background:#fff;white-space:pre-wrap}
+.message-card.unread{border-inline-start-color:var(--gold);background:#fffdf8}
+.message-card small{font-size:12px}
+.day-chip{cursor:pointer;margin:0}
+.day-chip input{position:absolute;opacity:0;pointer-events:none}
+.day-chip span{display:inline-block;padding:8px 14px;border:1px solid var(--line);font-size:13px;background:#fff;border-radius:2px;user-select:none}
+.day-chip input:checked+span{background:var(--navy);border-color:var(--navy);color:#fff}
+.day-chip input:focus-visible+span{outline:2px solid var(--gold);outline-offset:2px}
+.modal-content{border-radius:2px;border:0}
+.modal-title{font-size:22px;color:var(--navy)}
+.alert{border-radius:2px;font-size:13.5px}
+.toast{border-radius:2px}
+
+/* Responsive fixes */
+@media (max-width:991.98px){
+  .booking-layout{grid-template-columns:1fr}
+  .booking-aside{position:static}
+  .cta-panel{flex-direction:column;align-items:flex-start;padding:38px 30px}
+  .hero-image{height:380px}
+  .feature-image{height:340px}
+  .nav-actions{padding:14px 0}
+  .navbar-nav{padding-top:10px}
+}
+@media (max-width:767.98px){
+  .auth-card{grid-template-columns:1fr;min-height:0}
+  .auth-aside{padding:38px 28px}
+  .auth-aside h2{font-size:30px}
+  .auth-form-wrap{padding:36px 26px}
+  .dashboard-heading{flex-direction:column;align-items:flex-start}
+  .dashboard-heading h1{font-size:32px}
+  .footer-bottom{flex-direction:column;gap:8px}
+  .section-padding{padding:65px 0}
+  .booking-form-panel{padding:24px 18px}
+  .announcement-bar{height:auto;padding:8px 12px;flex-wrap:wrap}
+  .mini-stat-row{gap:22px;flex-wrap:wrap}
+  .page-hero{padding:60px 0 50px}
+}
+
+/* Arabic / RTL refinements */
+html[dir="rtl"] body{font-family:'Tajawal',sans-serif}
+html[dir="rtl"] .hero-image{border-radius:90px 2px 2px 2px}
+html[dir="rtl"] .feature-image{border-radius:70px 2px 2px 2px}
+html[dir="rtl"] .hero-image-wrap{direction:rtl;padding:0 30px 28px 20px}
+html[dir="rtl"] .hero-floating-card{left:auto;right:-2px}
+html[dir="rtl"] .avatar-stack{padding-left:0;padding-right:5px}
+html[dir="rtl"] .avatar-stack span{margin-left:0;margin-right:-6px}
+html[dir="rtl"] .proof-stars{margin-left:0;margin-right:auto}
+html[dir="rtl"] .auth-aside:after{right:auto;left:-140px}
+html[dir="rtl"] .stat-card i{right:auto;left:20px}
+html[dir="rtl"] .bi-arrow-up-right,html[dir="rtl"] .bi-arrow-right{transform:scaleX(-1)}
+html[dir="rtl"] .eyebrow,html[dir="rtl"] .table thead th,html[dir="rtl"] .status-badge,html[dir="rtl"] .announcement-bar{letter-spacing:0;text-transform:none}
+html[dir="rtl"] .table thead th{font-size:12px}
+html[dir="rtl"] .nav-link{font-size:14px}
+html[dir="rtl"] .btn{letter-spacing:0}
